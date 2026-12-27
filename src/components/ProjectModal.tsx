@@ -27,6 +27,7 @@ export default function ProjectModal({ project, onClose, onNext, nextTitle }: Pr
     if (isOpen && !d.open) {
       openerRef.current = document.activeElement as HTMLElement | null;
       d.showModal();
+      d.scrollTop = 0; // browsers without overflow: clip scroll to the focused button mid-animation
     }
     if (!isOpen && d.open) {
       d.close();
