@@ -53,7 +53,7 @@ const SERVICES = [
 
 const TESTIMONIALS = [
   { quote: "From simple edits to high-end motion graphics, they consistently delivered beyond expectations. Their creativity, attention to detail, and ability to bring our ideas to life made them an invaluable part of our projects.", name: "Manthan Jain", title: "Founder, Koshmet Branding · Ahmedabad", initials: "MJ", logo: koshmetLogo },
-  { quote: "They transformed our social media presence with sharp creatives, engaging edits, and a strategy that truly understands our brand. Professional, creative, and always on point.", name: "Vikas Gautam", title: "Founder, CoreXkart · Kanpur", initials: "VG", logo: corexkartLogo },
+  { quote: "They transformed our social media presence with sharp creatives, engaging edits, and a strategy that truly understands our brand. Professional, creative, and always on point.", name: "Vikas Gautam", title: "Founder, CoreXkart · Kanpur", initials: "VG", logo: corexkartLogo, wideLogo: true },
   { quote: "They've been an incredible creative partner for us. From The Big Why's videos to our social media graphics and editing, they've helped us build reach, generate quality leads, and maintain a strong digital presence.", name: "Anirudh Kumar", title: "Founder, Tripple One Solutions · Noida", initials: "AK", logo: trippleOneLogo, wideLogo: true },
   { quote: "From moodboards through to final delivery, the process was transparent and exhilarating. A genuinely world-class creative team.", name: "David Osei",   title: "Marketing Director, Fintech Labs", initials: "DO", logo: undefined },
 ];
