@@ -3,14 +3,13 @@ import logoPlaceholder from "@/imports/clipzip-placeholder.svg";
 import trippleOneLogo from "@/imports/tripple-one-logo.webp";
 import { media } from "@/media";
 import { PROJECTS } from "@/data/projects";
+import HeroCanvas from "@/components/HeroCanvas";
 import ProjectModal from "@/components/ProjectModal";
 
 /* ── Media (see src/media.ts for the file names to drop into src/imports) ── */
 const logoImg       = media("clipzip-logo.png") ?? logoPlaceholder;
 const koshmetLogo   = media("koshmet-logo.png");
 const corexkartLogo = media("corexkart-logo.png");
-const heroBg        = media("hero-bg.mp4");
-const heroPoster    = media("hero-poster.jpg");
 const starsBg       = media("stars-bg.mp4");
 const starsPoster   = media("stars-poster.jpg");
 
@@ -320,11 +319,9 @@ export default function App() {
       <main>
       {/* ════════ HERO ════════ */}
       <section id="top" className="hero" style={{ display: "flex", flexDirection: "column", justifyContent: "flex-end", padding: "120px 6% 8%", position: "relative", overflow: "hidden" }}>
-        {/* Video bg */}
+        {/* Background: drawn with code, CSS fallback underneath */}
         <div className="hero-fallback" aria-hidden="true" />
-        {heroBg && <video src={heroBg} poster={heroPoster} autoPlay={!reducedMotion} muted loop playsInline preload="auto" aria-hidden="true"
-          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", pointerEvents: "none", zIndex: 0 }}
-        />}
+        <HeroCanvas still={reducedMotion} />
         {/* Overlay */}
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.2) 40%, rgba(0,0,0,0.78) 80%, rgba(0,0,0,0.97) 100%)", zIndex: 1, pointerEvents: "none" }} />
 

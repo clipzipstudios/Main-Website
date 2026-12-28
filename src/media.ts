@@ -5,7 +5,6 @@
      clipzip-logo.png    ClipZip logo (nav, loader, about, footer)
      koshmet-logo.png    testimonial logo
      corexkart-logo.png  testimonial logo
-     hero-bg.mp4         hero background video   (optional still: hero-poster.jpg)
      stars-bg.mp4        testimonials background (optional still: stars-poster.jpg) */
 const files = import.meta.glob<string>("./imports/*.{png,jpg,jpeg,webp,svg,mp4}", {
   eager: true,

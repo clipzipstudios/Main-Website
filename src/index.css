@@ -44,7 +44,7 @@ body {
   min-height: 100svh;
 }
 
-/* Hero backdrop used until hero-bg.mp4 is added: ribbed blue-to-amber light */
+/* Shown behind the hero if HeroCanvas cannot draw: ribbed blue-to-amber light */
 .hero-fallback {
   position: absolute;
   inset: 0;
